@@ -991,5 +991,15 @@
   render();
 })();
 </script>
+
+<script>
+document.querySelectorAll('#hero-form,#contact-form').forEach(function(f){
+ f.addEventListener('submit',function(e){
+  var data={access_key:'5ab55baf-b035-498d-adb5-105f2a964705',subject:'New Property Lead - Gaurav Singh Properties',from_name:'Website Lead Form'};
+  new FormData(f).forEach(function(v,k){data[k]=v});
+  fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)}).catch(function(){});
+ },true);
+});
+</script>
 </body>
 </html>

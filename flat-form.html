@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flat Requirement Form | Gaurav Singh Properties</title>
+<meta name="description" content="Share your flat requirement - name, budget, configuration and city - and get matching options on WhatsApp.">
+<meta property="og:title" content="Flat Requirement Form | Gaurav Singh Properties">
+<meta property="og:description" content="Tell us the flat you are looking for and receive matching options.">
+<meta property="og:type" content="website">
+<style>
+  *{box-sizing:border-box}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:linear-gradient(160deg,#0f2439 0%,#173a5c 55%,#0f2439 100%);margin:0;color:#16283c;min-height:100vh;padding:28px 16px 40px}
+  .card{max-width:600px;margin:0 auto;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+  .head{background:linear-gradient(135deg,#c9972f,#a87c1f);color:#fff;padding:28px 28px 22px}
+  .head .brand{font-size:13px;letter-spacing:2px;text-transform:uppercase;font-weight:700;opacity:.92}
+  .head h1{margin:8px 0 6px;font-size:28px;line-height:1.2}
+  .head p{margin:0;font-size:15px;line-height:1.5;opacity:.96}
+  .body{padding:24px 28px 28px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+  @media(max-width:520px){.grid{grid-template-columns:1fr}.head,.body{padding-left:20px;padding-right:20px}}
+  label{display:block;margin:16px 0 6px;font-weight:700;font-size:14px}
+  label .req{color:#c0392b}
+  input,select,textarea{width:100%;padding:13px 14px;border:1.5px solid #d5dee8;border-radius:12px;font-size:16px;background:#fbfcfe;color:#16283c;outline:none}
+  input:focus,select:focus,textarea:focus{border-color:#c9972f;box-shadow:0 0 0 3px rgba(201,151,47,.18);background:#fff}
+  textarea{resize:vertical}
+  .hint{font-size:12.5px;color:#6b7c8f;margin-top:5px}
+  button{width:100%;padding:16px;margin-top:26px;border:0;border-radius:14px;background:#22b45e;color:#fff;font-size:17px;font-weight:800;cursor:pointer}
+  button:hover{background:#1c9c50}
+  .note{text-align:center;font-size:13px;color:#6b7c8f;margin:14px 0 0;line-height:1.5}
+  .note a{color:#173a5c;font-weight:700;text-decoration:none}
+  .divider{display:flex;align-items:center;gap:12px;margin:22px 0 2px;color:#8a9aac;font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+  .divider::before,.divider::after{content:"";flex:1;height:1px;background:#e3eaf2}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="head">
+    <div class="brand">Gaurav Singh Properties</div>
+    <h1>Flat Requirement Form</h1>
+    <p>Looking for a flat? Share your requirement below and we will send you matching options on WhatsApp.</p>
+  </div>
+  <div class="body">
+    <form id="leadForm" novalidate>
+      <div class="grid">
+        <div>
+          <label for="name">Full Name <span class="req">*</span></label>
+          <input id="name" name="name" type="text" placeholder="e.g. Rahul Sharma" autocomplete="name" required>
+        </div>
+        <div>
+          <label for="phone">Mobile Number <span class="req">*</span></label>
+          <input id="phone" name="phone" type="tel" inputmode="tel" placeholder="e.g. 98765 43210" autocomplete="tel" required>
+        </div>
+      </div>
+      <div class="grid">
+        <div>
+          <label for="budget">Budget <span class="req">*</span></label>
+          <input id="budget" name="budget" type="text" placeholder="e.g. 60-75 lakh" required>
+        </div>
+        <div>
+          <label for="configuration">Configuration <span class="req">*</span></label>
+          <input id="configuration" name="configuration" type="text" placeholder="e.g. 2 BHK / 3 BHK" required>
+        </div>
+      </div>
+      <label for="city">City <span class="req">*</span></label>
+      <input id="city" name="city" type="text" placeholder="e.g. Noida, Gurgaon, Delhi, Jaipur" required>
+      <div class="hint">Type the city where you want the flat. You can also mention a preferred sector or locality in the message below.</div>
+
+      <div class="divider">More Preferences</div>
+
+      <div class="grid">
+        <div>
+          <label for="area">Preferred Area / Locality</label>
+          <input id="area" name="area" type="text" placeholder="e.g. Sector 62, near metro">
+        </div>
+        <div>
+          <label for="size">Flat Size (sq. ft.)</label>
+          <input id="size" name="size" type="text" placeholder="e.g. 1100-1400 sq. ft.">
+        </div>
+      </div>
+      <div class="grid">
+        <div>
+          <label for="possession">Possession</label>
+          <select id="possession" name="possession">
+            <option value="">Select an option</option>
+            <option>Ready to Move</option>
+            <option>Under Construction</option>
+            <option>New Launch</option>
+            <option>No Preference</option>
+          </select>
+        </div>
+        <div>
+          <label for="floor">Preferred Floor</label>
+          <select id="floor" name="floor">
+            <option value="">Select an option</option>
+            <option>Ground / Low Floor</option>
+            <option>Middle Floor</option>
+            <option>High Floor</option>
+            <option>Top Floor</option>
+            <option>No Preference</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid">
+        <div>
+          <label for="furnishing">Furnishing</label>
+          <select id="furnishing" name="furnishing">
+            <option value="">Select an option</option>
+            <option>Unfurnished</option>
+            <option>Semi-Furnished</option>
+            <option>Fully Furnished</option>
+            <option>No Preference</option>
+          </select>
+        </div>
+        <div>
+          <label for="purpose">Purpose</label>
+          <select id="purpose" name="purpose">
+            <option value="">Select an option</option>
+            <option>Self Use</option>
+            <option>Investment</option>
+            <option>Rental Income</option>
+            <option>For Family</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid">
+        <div>
+          <label for="timeline">When Do You Want to Buy?</label>
+          <select id="timeline" name="timeline">
+            <option value="">Select an option</option>
+            <option>Immediately</option>
+            <option>Within 1 Month</option>
+            <option>Within 2-3 Months</option>
+            <option>Just Exploring</option>
+          </select>
+        </div>
+        <div>
+          <label for="loan">Home Loan Required?</label>
+          <select id="loan" name="loan">
+            <option value="">Select an option</option>
+            <option>Yes</option>
+            <option>No</option>
+            <option>Not Decided Yet</option>
+          </select>
+        </div>
+      </div>
+      <label for="message">Additional Requirements</label>
+      <textarea id="message" name="message" rows="3" placeholder="Anything else we should know - facing, parking, amenities, society preference, etc."></textarea>
+
+      <button type="submit">Send on WhatsApp</button>
+      <p class="note">Your details will be sent on WhatsApp so we can share matching flats.<br>
+      Prefer to talk? Call <a href="tel:+917979071713">+91 79790 71713</a></p>
+    </form>
+  </div>
+</div>
+<script>
+document.getElementById('leadForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var f = new FormData(this);
+  var get = function (k) { return (f.get(k) || '').toString().trim(); };
+  var name = get('name'), phone = get('phone'), budget = get('budget'),
+      configuration = get('configuration'), city = get('city');
+  if (!name || !phone || !budget || !configuration || !city) {
+    alert('Please fill in your name, mobile number, budget, configuration and city.');
+    return;
+  }
+  var lines = [
+    'Hello! I am looking for a flat.',
+    'Name: ' + name,
+    'Mobile: ' + phone,
+    'Budget: ' + budget,
+    'Configuration: ' + configuration,
+    'City: ' + city
+  ];
+  var optional = [
+    ['Preferred Area', get('area')],
+    ['Flat Size', get('size')],
+    ['Possession', get('possession')],
+    ['Preferred Floor', get('floor')],
+    ['Furnishing', get('furnishing')],
+    ['Purpose', get('purpose')],
+    ['Buying Timeline', get('timeline')],
+    ['Home Loan Required', get('loan')],
+    ['Additional Requirements', get('message')]
+  ];
+  optional.forEach(function (pair) { if (pair[1]) lines.push(pair[0] + ': ' + pair[1]); });
+  fetch('https://api.web3forms.com/submit', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      access_key: '5ab55baf-b035-498d-adb5-105f2a964705',
+      subject: 'New Flat Requirement Lead',
+      name: name, phone: phone, budget: budget,
+      configuration: configuration, city: city,
+      area: get('area'), size: get('size'), possession: get('possession'),
+      floor: get('floor'), furnishing: get('furnishing'), purpose: get('purpose'),
+      timeline: get('timeline'), loan: get('loan'), message: get('message')
+    })
+  }).catch(function () {});
+  window.open('https://wa.me/917979071713?text=' + encodeURIComponent(lines.join('\n')), '_blank');
+});
+</script>
+</body>
+</html>
